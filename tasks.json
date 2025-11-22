@@ -1,0 +1,28 @@
+
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build C++ Project (PRESENTATION 5)",
+      "type": "cppbuild",
+      "command": "g++",
+      "args": [
+        "-g",
+        // Lấy tất cả file .cpp ở thư mục gốc
+        "${workspaceFolder}/*.cpp",
+        "-o",
+        // Đặt tên file thực thi (file .exe)
+        "${workspaceFolder}/ChuongTrinhThuVien"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "problemMatcher": ["$gcc"],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "detail": "Biên dịch toàn bộ project trong thư mục PRESENTATION 5."
+    }
+  ]
+}
